@@ -1,0 +1,7 @@
+__pycache__/
+*.pyc
+*.bak
+hud-cache.txt*
+claude-status.json
+statusline-next
+limits.json

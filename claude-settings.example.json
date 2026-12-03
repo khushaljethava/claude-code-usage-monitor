@@ -1,0 +1,7 @@
+{
+  "statusLine": {
+    "type": "command",
+    "command": "~/.config/conky/conky-ai-usage/claude_status.py",
+    "padding": 0
+  }
+}
